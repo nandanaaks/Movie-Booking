@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CineBook</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-900 text-white scroll-smooth">
+
+    <!-- nav  -->
+    <nav class="bg-gray-800 fixed top-0 w-full z-20 shadow">
+        <div class="max-w-7xl mx-auto px-3 py-3 flex flex-wrap justify-between items-center">
+            <h1 class="text-2xl font-bold text-red-500">CineBook</h1>
+            <ul class="flex flex-wrap justify-center gap-3 mt-4 md:mt-0 text-sm md:text-base text-center">
+                <li><a href="#home" class="hover:text-red-400">Home</a></li>
+                <li><a href="#now-showing" class="hover:text-red-400">Now Showing</a></li>
+                <li><a href="#coming-soon" class="hover:text-red-400">Upcoming Movies</a></li>
+                <li><a href="#offers" class="hover:text-red-400">Offers</a></li>
+                <li><a href="#contact" class="hover:text-red-400">Contact</a></li>
+                <li><a href="#login" class="hover:text-red-400">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Home  -->
+    <section id="home" class="pt-24 h-screen bg-cover bg-center flex items-center justify-center relative"
+        style="background-image: url('https://images.unsplash.com/photo-1709127129179-d6b06e0265be?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8bW92aWUlMjBib29raW5nJTIwdGhlYXRyZXxlbnwwfHwwfHx8MA%3D%3D');">
+        <div class="absolute inset-0 bg-black opacity-70"></div>
+        <div class="text-center relative z-10 px-4">
+            <h2 class="text-4xl md:text-6xl font-bold mb-4">Welcome to <span class="text-red-500">CineBook</span>
+                <br>Book Your Favorite Movies Now!
+            </h2>
+            <p class="text-lg md:text-xl text-gray-300">Easy booking, great seats, and amazing experience</p>
+            <a href="#now-showing"
+                class="mt-6 inline-block bg-red-500 hover:bg-red-600 text-white py-2 px-6 rounded-lg transition">Book
+                Now</a>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="bg-gray-800 py-10 px-4 text-center">
+        <h3 class="text-2xl font-semibold mb-4">Search Your Movie</h3>
+        <input type="text" placeholder="Search for a movie..."
+            class="w-full md:w-1/2 px-4 py-2 rounded-lg bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-red-500" />
+    </section>
+
+
+    <!-- Now Showing -->
+    <section id="now-showing" class="py-12 px-4 bg-gray-900">
+        <h2 class="text-3xl font-bold text-center mb-8 text-red-500">Now Showing</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-7xl mx-auto">
+
+            <!-- Movie Card 1 -->
+            <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition">
+                <img src="https://assetscdn1.paytm.com/images/cinema/Mission--Impossible---The-Final-Reckoning--b114c780-aed9-11ef-bc2a-b3bdb2a5e787.jpg?format=webp"
+                    alt="Movie Poster" class="w-full object-cover" />
+                <div class="p-4 space-y-1">
+                    <h3 class="text-lg font-bold">Mission Impossible-The Final Reckoning</h3>
+                    <p class="text-gray-400 text-sm">Action,Adventure | 2h 10m</p>
+                    <p class="text-sm text-gray-300">Rating: ⭐ 4.5 | UA 13+</p>
+                    <a href="#book"
+                        class="inline-block mt-2 bg-red-500 hover:bg-red-600 text-white py-1 px-3 rounded-lg text-sm">Book
+                        Now</a>
+                </div>
+            </div>
+
+            <!-- Movie Card 2 -->
+            <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition">
+                <img src="https://assetscdn1.paytm.com/images/cinema/DNA-poster-90bfa170-4ab1-11f0-bdae-31cf0cb4d840.jpg?format=webp"
+                    alt="Movie Poster" class="w-full object-cover" />
+                <div class="p-4 space-y-1">
+                    <h3 class="text-lg font-bold">DNA</h3>
+                    <p class="text-gray-400 text-sm">Crime,Drama | 1h 45m</p>
+                    <p class="text-sm text-gray-300">Rating: ⭐ 4.2 | UA 13+</p>
+                    <a href="#book" class="inline-block mt-2 bg-red-500 hover:bg-red-600 text-white py-1 px-3 rounded-lg text-sm">Book
+                        Now</a>
+                </div>
+            </div>
+
+            <!-- Movie Card 3 -->
+            <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition">
+                <img src="https://assetscdn1.paytm.com/images/cinema/Elio_3_Poster-280d4760-4aaa-11f0-8983-154c867b019d.jpg?format=webp"
+                    alt="Movie Poster" class="w-full object-cover" />
+                <div class="p-4 space-y-1">
+                    <h3 class="text-lg font-bold">Elio</h3>
+                    <p class="text-gray-400 text-sm">Comedy | 2h</p>
+                    <p class="text-sm text-gray-300">Rating: ⭐ 4.0 | U</p>
+                    <a href="#book"
+                        class="inline-block mt-2 bg-red-500 hover:bg-red-600 text-white py-1 px-3 rounded-lg text-sm">Book
+                        Now</a>
+                </div>
+            </div>
+
+            <!-- Movie Card 4 -->
+            <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition">
+                <img src="https://assetscdn1.paytm.com/images/cinema/RAID-2-c05b51a0-21b6-11f0-a22b-459bceb33eba.jpg?format=webp"
+                    alt="Movie Poster" class="w-full object-cover" />
+                <div class="p-4 space-y-1">
+                    <h3 class="text-lg font-bold">Raid 2</h3>
+                    <p class="text-gray-400 text-sm">Thriller | 2h 20m</p>
+                    <p class="text-sm text-gray-300">Rating: ⭐ 4.7 | UA</p>
+                    <a href="#book"
+                        class="inline-block mt-2 bg-red-500 hover:bg-red-600 text-white py-1 px-3 rounded-lg text-sm">Book
+                        Now</a>
+                </div>
+            </div>
+            <div class="text-center mt-8">
+                <a href="#!"
+                    class="inline-block bg-red-500 hover:bg-red-600 text-white px-6 py-2 rounded-lg transition">View
+                    More</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Coming Soon -->
+    <section id="coming-soon" class="py-12 px-4 bg-gray-800">
+        <h2 class="text-3xl font-bold text-center mb-8 text-red-500">Upcoming Movies</h2>
+        <div class="overflow-x-auto">
+            <div class="flex md:grid md:grid-cols-6 gap-6 max-w-7xl mx-auto md:overflow-visible">
+
+                <!-- Card 1 -->
+                <div class="min-w-[180px] bg-gray-900 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition">
+                    <img src="https://assetscdn1.paytm.com/images/cinema/NIkta-roy-poster-ab7fb260-476f-11f0-9e2f-7177c6972b4c.jpg?format=webp&imwidth=582"
+                        alt="Movie Poster" class="w-full object-cover" />
+                    <div class="p-3">
+                        <h3 class="text-lg font-bold">Nikita Roy</h3>
+                        <p class="text-gray-400 text-xs"> Hindi</p>
+                        <p class="text-gray-400 text-xs">Thriller</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="min-w-[180px] bg-gray-900 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition">
+                    <img src="https://assetscdn1.paytm.com/images/cinema/maaa-f639bac0-3adc-11f0-aa9f-8fefdb33bbbf.jpg?format=webp"
+                        alt="Movie Poster" class="w-full object-cover" />
+                    <div class="p-3">
+                        <h3 class="text-lg font-bold">Maa</h3>
+                        <p class="text-gray-400 text-xs">Hindi</p>
+                        <p class="text-gray-400 text-xs">Horror</p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="min-w-[180px] bg-gray-900 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition">
+                    <img src="https://assetscdn1.paytm.com/images/cinema/fantastic-4-9cf2c850-1ea1-11f0-a22b-459bceb33eba.jpg?format=webp"
+                        alt="Movie Poster" class="w-full object-cover" />
+                    <div class="p-3">
+                        <h3 class="text-lg font-bold">The Fantastic Four:First Steps</h3>
+                        <p class="text-gray-400 text-xs">English</p>
+                        <p class="text-gray-400 text-xs"> Action,Adventure</p>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="min-w-[180px] bg-gray-900 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition">
+                    <img src="https://assetscdn1.paytm.com/images/cinema/Soothravakyam-%20(1)-e8a27850-36ce-11f0-aa9f-8fefdb33bbbf.jpg?format=webp"
+                        alt="Movie Poster" class="w-full object-cover" />
+                    <div class="p-3">
+                        <h3 class="text-lg font-bold">Soothravakyam</h3>
+                        <p class="text-gray-400 text-xs"> Malayalam</p>
+                        <p class="text-gray-400 text-xs">Drama</p>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="min-w-[180px] bg-gray-900 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition">
+                    <img src="https://assetscdn1.paytm.com/images/cinema/Junior-74ce55a0-4a94-11f0-bdae-31cf0cb4d840.jpg?format=webp"
+                        alt="Movie Poster" class="w-full object-cover" />
+                    <div class="p-3">
+                        <h3 class="text-lg font-bold">Junior</h3>
+                        <p class="text-gray-400 text-xs">Kannada</p>
+                        <p class="text-gray-400 text-xs">Drama</p>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="min-w-[180px] bg-gray-900 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition">
+                    <img src="https://assetscdn1.paytm.com/images/cinema/Good-Day_Poster-dfa43fc0-4c0b-11f0-a9c8-c31f01c88c4b.jpg?format=webp"
+                        alt="Movie Poster" class="w-full object-cover" />
+                    <div class="p-3">
+                        <h3 class="text-lg font-bold">Good Day</h3>
+                        <p class="text-gray-400 text-xs">Tamil</p>
+                        <p class="text-gray-400 text-xs">Social</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section id="book" class="py-12 px-4 bg-gray-900">
+        <h2 class="text-3xl font-bold text-center mb-8 text-red-500">Book Your Tickets</h2>
+        <form class="max-w-2xl mx-auto bg-gray-800 p-6 rounded-lg space-y-4">
+            <input type="text" placeholder="Name" class="w-full px-4 py-2 bg-gray-700 rounded-lg text-white" />
+            <input type="email" placeholder="Email" class="w-full px-4 py-2 bg-gray-700 rounded-lg text-white" />
+            <input type="date" class="w-full px-4 py-2 bg-gray-700 rounded-lg text-white" />
+            <select class="w-full px-4 py-2 bg-gray-700 rounded-lg text-white">
+                <option>Select Movie</option>
+                <option>Movie 1</option>
+                <option>Movie 2</option>
+            </select>
+            <select class="w-full px-4 py-2 bg-gray-700 rounded-lg text-white">
+                <option>Select Theatre</option>
+                <option>PVR Kochi</option>
+                <option>INOX Trivandrum</option>
+                <option>Cinepolis - Calicut</option>
+            </select>
+            <input type="number" min="1" placeholder="Number of Tickets"
+                class="w-full px-4 py-2 bg-gray-700 rounded-lg text-white" />
+            <button class="bg-red-500 hover:bg-red-600 text-white px-6 py-2 rounded-lg w-full">Book Now</button>
+        </form>
+    </section>
+    
+
+    <!-- Offers & Discounts Section -->
+    <section id="offers" class="py-12 px-4 bg-gray-800">
+        <h2 class="text-3xl font-bold text-center mb-8 text-red-500">Offers & Discounts</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+
+            <!-- Offer 1 -->
+            <div class="bg-gray-900 p-6 rounded-xl text-center hover:scale-105 transition shadow-lg">
+                <h3 class="text-xl font-bold text-white mb-2">Weekend Blast</h3>
+                <p class="text-gray-300 text-sm mb-3">Enjoy 20% off on tickets booked for Saturday and Sunday shows.</p>
+                <p class="text-red-400 font-semibold">Use Code: WEEKEND20</p>
+            </div>
+
+            <!-- Offer 2 -->
+            <div class="bg-gray-900 p-6 rounded-xl text-center hover:scale-105 transition shadow-lg">
+                <h3 class="text-xl font-bold text-white mb-2">Bank Partner Offer</h3>
+                <p class="text-gray-300 text-sm mb-3">Flat ₹150 cashback on using ABC Bank credit cards above ₹500.</p>
+                <p class="text-red-400 font-semibold">Use Code: ABC150</p>
+            </div>
+
+            <!-- Offer 3 -->
+            <div class="bg-gray-900 p-6 rounded-xl text-center hover:scale-105 transition shadow-lg">
+                <h3 class="text-xl font-bold text-white mb-2">Snack Combo Saver</h3>
+                <p class="text-gray-300 text-sm mb-3">Buy 2 tickets + popcorn combo, get 1 cold drink FREE!</p>
+                <p class="text-red-400 font-semibold">Auto-Applied at Checkout</p>
+            </div>
+
+        </div>
+
+        <!-- View All Offers -->
+        <div class="text-center mt-8">
+            <a href="#!"
+                class="inline-block bg-red-500 hover:bg-red-600 text-white px-6 py-2 rounded-lg transition">View All
+                Offers</a>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="bg-gray-800 py-12 px-4">
+        <h2 class="text-3xl font-bold text-center mb-6 text-red-500">Contact Us</h2>
+        <div class="max-w-xl mx-auto text-center text-gray-300">
+            <p>Email: support@cinebook.com</p>
+            <p>Phone: +91 98765 43210</p>
+            <p>Address: Cineplex Building, Kerala</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-center py-4 border-t border-gray-700">
+        <p class="text-sm text-gray-500">© 2025 CineBook. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
